@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1d3d64"></stop>
+            <stop offset="100%" stop-color="#30265c"></stop>
+        </linearGradient>
+    </defs>
+
+    <rect width="500" height="320" rx="24" fill="url(#bg)"></rect>
+
+    <circle cx="390" cy="65" r="35" fill="#55b8ff" opacity="0.15"></circle>
+    <circle cx="90" cy="245" r="45" fill="#a78bfa" opacity="0.15"></circle>
+
+    <rect x="125" y="55" width="250" height="165" rx="12" fill="#0b1120" stroke="#55b8ff" stroke-width="4"></rect>
+
+    <rect x="140" y="70" width="220" height="135" rx="5" fill="#131e32"></rect>
+
+    <text x="155" y="105" fill="#a78bfa" font-size="16" font-family="monospace">class Developer:</text>
+    <text x="155" y="135" fill="#86efac" font-size="15" font-family="monospace">learn()</text>
+    <text x="155" y="165" fill="#55b8ff" font-size="15" font-family="monospace">create()</text>
+
+    <path d="M225 220 L275 220 L290 245 L210 245 Z" fill="#55b8ff"></path>
+    <rect x="175" y="245" width="150" height="10" rx="5" fill="#9aaac3"></rect>
+
+    <text x="250" y="290" text-anchor="middle" fill="#edf3ff" font-size="17" font-family="Arial">LEARN • CODE • CREATE</text>
+</svg>
